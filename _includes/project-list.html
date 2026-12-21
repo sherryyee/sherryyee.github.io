@@ -1,0 +1,59 @@
+{% assign compact = include.compact | default: false %}
+<div class="projects-block{% if compact %} projects-block--compact{% endif %}">
+  {% if site.data.projects.featured %}
+    <div class="projects-featured">
+      {% for project in site.data.projects.featured %}
+        <div class="project-card">
+          <div class="project-card__badges">
+            <span class="project-badge project-badge--program">
+              <span class="lang-zh">{{ project.program_zh }}</span>
+              <span class="lang-en">{{ project.program_en }}</span>
+            </span>
+            <span class="project-badge project-badge--category">
+              <span class="lang-zh">{{ project.category_zh }}</span>
+              <span class="lang-en">{{ project.category_en }}</span>
+            </span>
+            {% if project.period %}
+              <span class="project-badge project-badge--period">{{ project.period }}</span>
+            {% endif %}
+          </div>
+          <h3 class="project-card__title">
+            <span class="lang-zh">{{ project.title_zh }}</span>
+            <span class="lang-en">{{ project.title_en }}</span>
+          </h3>
+          <dl class="project-card__meta">
+            <div class="project-card__meta-row">
+              <dt><span class="lang-zh">计划类别</span><span class="lang-en">Program Category</span></dt>
+              <dd><span class="lang-zh">{{ project.program_zh }}</span><span class="lang-en">{{ project.program_en }}</span></dd>
+            </div>
+            <div class="project-card__meta-row">
+              <dt><span class="lang-zh">项目类别</span><span class="lang-en">Project Category</span></dt>
+              <dd><span class="lang-zh">{{ project.category_zh }}</span><span class="lang-en">{{ project.category_en }}</span></dd>
+            </div>
+            {% if project.period %}
+              <div class="project-card__meta-row">
+                <dt><span class="lang-zh">起止时间</span><span class="lang-en">Project Period</span></dt>
+                <dd>{{ project.period }}</dd>
+              </div>
+            {% endif %}
+          </dl>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  {% if site.data.projects.items %}
+    <ul class="project-list">
+      {% for item in site.data.projects.items %}
+        <li class="project-list__item">
+          <span class="lang-zh">
+            <strong>{{ item.period }}</strong>：{{ item.title_zh }}{% if item.source_zh %}，{{ item.source_zh }}{% endif %}{% if item.role_zh %}，{{ item.role_zh }}{% endif %}。
+          </span>
+          <span class="lang-en">
+            <strong>{{ item.period | replace: " -- ", " – " }}</strong>: {{ item.title_en }}{% if item.source_en %}, {{ item.source_en }}{% endif %}{% if item.role_en %}, {{ item.role_en }}{% endif %}.
+          </span>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</div>

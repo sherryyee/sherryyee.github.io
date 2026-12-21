@@ -23,9 +23,12 @@ This repository hosts the personal academic homepage of **Xiaoyi Tao (陶小旖)
 
 ## 仓库结构 / Repository Structure
 
-- [`_config.yml`](_config.yml) — 站点全局配置与个人基本信息 / Site-wide configuration & author profile
-- [`_pages/about.md`](_pages/about.md) — 个人主页正文（简介、研究方向、论文、专利、项目与学术服务）/ Homepage content
-- [`_data/navigation.yml`](_data/navigation.yml) — 导航栏配置 / Navigation bar settings
+- [`_config.yml`](_config.yml) — 站点全局配置与中英文个人基本信息 / Site-wide configuration & bilingual author profile
+- [`_pages/about.md`](_pages/about.md) — 中英文个人主页正文（简介、研究方向、科研项目、论文、专利、奖励与学术服务）/ Bilingual homepage content
+- [`_pages/projects.md`](_pages/projects.md) & [`_data/projects.yml`](_data/projects.yml) — 科研项目专栏与项目数据源 / Research projects page & structured project data
+- [`_pages/publications.md`](_pages/publications.md) & [`_pages/cv.md`](_pages/cv.md) — 中英文论文成果与学术履历页面 / Bilingual publications and CV pages
+- [`_data/navigation.yml`](_data/navigation.yml) — 中英文导航栏配置 / Bilingual navigation bar settings
+- [`assets/js/lang-toggle.js`](assets/js/lang-toggle.js) & [`assets/css/home.css`](assets/css/home.css) — 中英文语言切换脚本与样式 / Bilingual toggle script and styling
 - [`_publications/`](_publications/) — 论文条目 / Publications
 - [`files/`](files/) & [`images/`](images/) — 静态资源与图片 / Static files and images
 
