@@ -13,6 +13,9 @@
               <span class="lang-zh">{{ project.category_zh }}</span>
               <span class="lang-en">{{ project.category_en }}</span>
             </span>
+            {% if project.period %}
+              <span class="project-badge project-badge--period">{{ project.period }}</span>
+            {% endif %}
           </div>
           <h3 class="project-card__title">
             <span class="lang-zh">{{ project.title_zh }}</span>
@@ -27,6 +30,12 @@
               <dt><span class="lang-zh">项目类别</span><span class="lang-en">Project Category</span></dt>
               <dd><span class="lang-zh">{{ project.category_zh }}</span><span class="lang-en">{{ project.category_en }}</span></dd>
             </div>
+            {% if project.period %}
+              <div class="project-card__meta-row">
+                <dt><span class="lang-zh">起止时间</span><span class="lang-en">Project Period</span></dt>
+                <dd>{{ project.period }}</dd>
+              </div>
+            {% endif %}
           </dl>
         </div>
       {% endfor %}

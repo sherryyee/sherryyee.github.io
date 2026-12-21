@@ -140,6 +140,12 @@ html[data-theme="dark"] .academic-home__card h3 { color: #f3b8d0; }
   border: 1px solid #c7d36f;
 }
 
+.project-badge--period {
+  background: #eee7ea;
+  color: #5b1836;
+  border: 1px solid #dccad3;
+}
+
 .project-card__title {
   color: #29242a;
   font-size: 1.06rem;
@@ -151,7 +157,7 @@ html[data-theme="dark"] .academic-home__card h3 { color: #f3b8d0; }
 
 .project-card__meta {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
   gap: 0.5rem 1.25rem;
   margin: 0;
   padding-top: 0.65rem;
@@ -204,6 +210,12 @@ html[data-theme="dark"] .project-badge--category {
   background: rgba(199, 211, 111, 0.18);
   color: #e4ed9c;
   border-color: rgba(199, 211, 111, 0.45);
+}
+
+html[data-theme="dark"] .project-badge--period {
+  background: rgba(255, 255, 255, 0.1);
+  color: #f3d7e4;
+  border-color: rgba(255, 255, 255, 0.22);
 }
 
 html[data-theme="dark"] .project-card__meta {
