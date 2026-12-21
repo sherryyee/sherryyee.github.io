@@ -8,6 +8,8 @@ items:
     source_en: "Tianjin Natural Science Foundation"
     category_zh: "联合基金重点项目"
     category_en: "Key Project of the Joint Fund"
+    role_zh: "主持"
+    role_en: "Principal Investigator"
   - period: "2026–2027"
     title_zh: "肺结节动态演变时序推理与生长风险预警关键技术研发"
     title_en: "Key Technologies for Temporal Reasoning of Pulmonary Nodule Dynamic Evolution and Growth Risk Early Warning"
