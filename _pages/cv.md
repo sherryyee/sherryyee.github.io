@@ -91,7 +91,7 @@ Published over 30 academic papers (including 9 as first author and 7 as correspo
 
 <h2 id="projects"><span class="lang-zh">科研项目</span><span class="lang-en">Research Projects</span></h2>
 
-{% include project-list.html compact=true %}
+{% include project-list.html %}
 
 <h2 id="teaching"><span class="lang-zh">教学与学生指导</span><span class="lang-en">Teaching &amp; Mentoring</span></h2>
 
