@@ -9,10 +9,17 @@
 
 main:
   - title: "首页"
+    title_en: "Home"
     url: /
   - title: "研究方向"
+    title_en: "Research"
     url: /#research
+  - title: "科研项目"
+    title_en: "Projects"
+    url: /projects/
   - title: "论文成果"
+    title_en: "Publications"
     url: /publications/
   - title: "学术履历"
+    title_en: "CV"
     url: /cv/

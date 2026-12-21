@@ -13,9 +13,12 @@
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{% if link.title_en %}<span class="lang-zh">{{ link.title }}</span><span class="lang-en">{{ link.title_en }}</span>{% else %}{{ link.title }}{% endif %}</a></li>
           {% endfor %}
-          <li id="theme-toggle" class="masthead__menu-item persist tail">
+          <li id="lang-toggle" class="masthead__menu-item persist tail">
+            <a id="lang-toggle-btn" role="button" tabindex="0" aria-label="Switch language between Chinese and English" title="切换中英文 / Switch language"><span class="lang-pill"><span class="lang-opt lang-opt--zh">中文</span><span class="lang-sep">/</span><span class="lang-opt lang-opt--en">EN</span></span></a>
+          </li>
+          <li id="theme-toggle" class="masthead__menu-item persist">
             <a><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
           </li>
         </ul>

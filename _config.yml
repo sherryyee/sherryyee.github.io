@@ -25,8 +25,11 @@ author:
   avatar           : "profile.png"
   name             : "陶小旖 | Xiaoyi Tao"
   bio              : "天津商业大学讲师｜TANKLab 合作导师"
+  bio_en           : "Lecturer, Tianjin University of Commerce | Co-advisor, TANKLab"
   location         : "Tianjin, China"
+  location_zh      : "中国 · 天津"
   employer         : "Tianjin University of Commerce"
+  employer_zh      : "天津商业大学"
   uri              : #
   email            : "taoxiaoyi2011@gmail.com" 
 
